@@ -42,22 +42,13 @@ My interests include software engineering, computer systems, networking and info
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-555555?style=flat-square&logo=figma&logoColor=white)
 
-## Featured project
+## Featured projects
 
 ### EldenGuesser — Bachelor's Thesis Project
 
 A web-based location guessing game inspired by GeoGuessr and set in the world of Elden Ring, developed in a team of three.
 
-**94 locations · 2 interactive maps · Up to 5 rounds per game**
-
-My personal contributions:
-
-- Game logic and state management.
-- Randomized location selection using the Fisher–Yates algorithm.
-- Distance-based scoring with a normalized exponential function.
-- Transactional data persistence in PostgreSQL.
-- Global leaderboard and asynchronous client-server communication.
-- Functional testing and analysis of score integrity limitations.
+My contribution focused on game logic, scoring algorithms, transactional data persistence and leaderboard management.
 
 **Tech stack:** JavaScript, PHP, PostgreSQL, Leaflet, HTML, CSS, JSON and XML.
 
