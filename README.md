@@ -61,7 +61,7 @@ My personal contributions:
 
 **Tech stack:** JavaScript, PHP, PostgreSQL, Leaflet, HTML, CSS, JSON and XML.
 
-[Explore the live demo](https://eldenguesser.alwaysdata.net/)
+[Technical showcase](https://github.com/Lor3nzoR/Eldenguesser-Showcase) · [Live demo](https://eldenguesser.alwaysdata.net/)
 
 ## Currently focusing on
 
